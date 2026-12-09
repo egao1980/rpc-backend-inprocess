@@ -1,7 +1,7 @@
 (defsystem "rpc-backend-inprocess"
   :version "0.1.0"
   :description "In-process transport for rpc-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("rpc-protocol")
 
