@@ -12,7 +12,7 @@
   :in-order-to ((test-op (test-op "rpc-backend-inprocess/tests"))))
 
 (defsystem "rpc-backend-inprocess/tests"
-  :depends-on ("rpc-backend-inprocess" "rove")
+  :depends-on ("rpc-backend-inprocess" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
